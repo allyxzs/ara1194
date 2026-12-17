@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Weighted progress by area">
+<rect width="880" height="460" fill="#1a0b12"/>
+<circle cx="760" cy="330" r="86" fill="#ff7a59" opacity="0.9"/>
+<circle cx="760" cy="330" r="86" fill="none" stroke="#ffb199" stroke-width="3"/>
+<rect x="0" y="330" width="880" height="130" fill="#12060d"/>
+<line x1="0" y1="330" x2="880" y2="330" stroke="#ff7a59" stroke-width="3"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#ffe9e2">ARA 1194 — Weighted progress by area</text>
+<text x="40" y="80" font-family="monospace" font-size="16" fill="#ffb199">overall 40.0% · done 3/9 · overdue 2</text>
+<text x="40" y="132" font-family="monospace" font-size="14" fill="#ffd9cf">communication</text>
+<rect x="210" y="116" width="380" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+<rect x="210" y="116" width="380.0" height="20" rx="10" fill="#ff7a59"/>
+<text x="606" y="132" font-family="monospace" font-size="14" fill="#ffe9e2">100.0%</text>
+<text x="40" y="166" font-family="monospace" font-size="14" fill="#ffd9cf">trust</text>
+<rect x="210" y="150" width="380" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+<text x="606" y="166" font-family="monospace" font-size="14" fill="#ffe9e2">0.0%</text>
+<text x="40" y="200" font-family="monospace" font-size="14" fill="#ffd9cf">quality_time</text>
+<rect x="210" y="184" width="380" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+<rect x="210" y="184" width="217.0" height="20" rx="10" fill="#ff7a59"/>
+<text x="606" y="200" font-family="monospace" font-size="14" fill="#ffe9e2">57.1%</text>
+<text x="40" y="234" font-family="monospace" font-size="14" fill="#ffd9cf">boundaries</text>
+<rect x="210" y="218" width="380" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+<text x="606" y="234" font-family="monospace" font-size="14" fill="#ffe9e2">0.0%</text>
+<text x="40" y="268" font-family="monospace" font-size="14" fill="#ffd9cf">repair</text>
+<rect x="210" y="252" width="380" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+<text x="606" y="268" font-family="monospace" font-size="14" fill="#ffe9e2">0.0%</text>
+<text x="40" y="302" font-family="monospace" font-size="14" fill="#ffd9cf">gratitude</text>
+<rect x="210" y="286" width="380" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+<text x="606" y="302" font-family="monospace" font-size="14" fill="#ffe9e2">0.0%</text>
+<text x="40" y="436" font-family="monospace" font-size="15" fill="#ffb199">next: Apologize and repair the missed plan (score 40.0)</text>
+</svg>
