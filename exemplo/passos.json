@@ -1,0 +1,77 @@
+{
+  "reference_date": "2026-12-17",
+  "steps": [
+    {
+      "title": "Weekly check-in conversation",
+      "area": "communication",
+      "priority": 5,
+      "effort": 2,
+      "due": "2026-12-14",
+      "done": true
+    },
+    {
+      "title": "Agree a phone-free dinner",
+      "area": "quality_time",
+      "priority": 4,
+      "effort": 1,
+      "due": "2026-12-15",
+      "done": true
+    },
+    {
+      "title": "Apologize and repair the missed plan",
+      "area": "repair",
+      "priority": 5,
+      "effort": 2,
+      "due": "2026-12-16",
+      "done": false
+    },
+    {
+      "title": "Share the weekly calendar",
+      "area": "trust",
+      "priority": 3,
+      "effort": 2,
+      "due": "2026-12-18",
+      "done": false
+    },
+    {
+      "title": "Set a boundary on work messages",
+      "area": "boundaries",
+      "priority": 4,
+      "effort": 2,
+      "due": "2026-12-20",
+      "done": false
+    },
+    {
+      "title": "Write a short gratitude note",
+      "area": "gratitude",
+      "priority": 2,
+      "effort": 1,
+      "due": "2026-12-19",
+      "done": false
+    },
+    {
+      "title": "Plan a weekend walk together",
+      "area": "quality_time",
+      "priority": 3,
+      "effort": 2,
+      "due": "2026-12-27",
+      "done": false
+    },
+    {
+      "title": "Review the shared budget calmly",
+      "area": "trust",
+      "priority": 4,
+      "effort": 4,
+      "due": "2026-12-10",
+      "done": false
+    },
+    {
+      "title": "Listen without interrupting exercise",
+      "area": "communication",
+      "priority": 5,
+      "effort": 2,
+      "due": "2026-12-22",
+      "done": true
+    }
+  ]
+}
